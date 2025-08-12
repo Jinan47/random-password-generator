@@ -1,0 +1,45 @@
+* {
+  margin: 0;
+  padding: 0;
+  font-weight: normal;
+  user-select: none;
+}
+
+body {
+  background-color: #1f2937;
+  color: white;
+  font-family: "Poppins", sans-serif;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+}
+span {
+  color: #4adf86;
+}
+h4 {
+  color: #d8d7da;
+}
+button {
+  background-color: #10b981;
+  color: white;
+  padding: 10px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  margin: 20px 0px;
+  font-weight: 400;
+}
+#passwords {
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+}
+.password {
+  background-color: #273549;
+  color: #4adf86;
+  padding: 10px 20px;
+  border-radius: 5px;
+  user-select: text;
+}
